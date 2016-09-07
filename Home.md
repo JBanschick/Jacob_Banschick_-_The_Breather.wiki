@@ -1,0 +1,1 @@
+The Planlov (Working Title) is a small device/app which conditions the user to associate daily reminders with non-intrusive sounds & tones. For the scatterbrained many of us who long to become more productive in our daily lives.
