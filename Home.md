@@ -1,5 +1,3 @@
-~~The Planlov (Working Title) is a small device/app which conditions the user to associate daily reminders with non-intrusive sounds & tones. For the scatterbrained many of us who long to become more productive in our daily lives.~~
-
 Has this ever happened to you? You're set to give your big speech you've been practicing all week, but OH NO! All eyes are on you now! Oh god, and now you forgot what you were talking about! That's why we prepared cue cards, lets just find where we left o- OH NO, YOU'VE DROPPED THEM ALL! What do you do now?! Scream? Cry? *Both?* If only you could regain control of this situation. But that's impossible, you're better off assuming the fetal position...*until now!* Introducing: 
 
 #The Breather
