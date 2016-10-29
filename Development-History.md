@@ -51,7 +51,7 @@ Success! The back of the case and the clip were redesigned as separate pieces, w
 [<img src="http://i.imgur.com/gf2EjoA.jpg" height = 200px>](http://i.imgur.com/gf2EjoA.jpg)
 [<img src="http://i.imgur.com/RKHUeXp.jpg" height = 200px>](http://i.imgur.com/RKHUeXp.jpg)
 [<img src="http://i.imgur.com/gTdLx3A.jpg" height = 200px>](http://i.imgur.com/gTdLx3A.jpg)
-[<img src="http://i.imgur.com/gTdLx3A.jpg" height = 200px>](http://i.imgur.com/gTdLx3A.jpg)
+[<img src="http://i.imgur.com/whN572t.jpg" height = 200px>](http://i.imgur.com/whN572t.jpg)
 
 Armature wire was used to take measurements for an earpiece, and clay prototypes were made up.
 
