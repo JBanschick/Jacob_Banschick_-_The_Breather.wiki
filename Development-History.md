@@ -58,6 +58,6 @@ Armature wire was used to take measurements for an earpiece, and clay prototypes
 ##Transmitter 3D Design
 
 [<img src="http://i.imgur.com/0cW03lb.png" height = 200px>](http://i.imgur.com/0cW03lb.png)
-[<img src="http://i.imgur.com/0cW03lb.png" height = 200px>](http://i.imgur.com/0cW03lb.png)
+[<img src="http://i.imgur.com/B5mMP9P.png" height = 200px>](http://i.imgur.com/B5mMP9P.png)
 
 Measurements were taken of the components to be used in the device. Unfortunately, one component wasn't accounted for, and therefore the device will need to be redesigned. 
