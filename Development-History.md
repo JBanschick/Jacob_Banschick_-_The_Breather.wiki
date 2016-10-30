@@ -32,7 +32,6 @@ First 3d print. (Green was not my first pick, but whatever!) An error in the sup
 
 [<img src="http://i.imgur.com/dnxsQLa.jpg" height = 200px>](http://i.imgur.com/dnxsQLa.jpg)
 [<img src="http://i.imgur.com/py3Q0Vs.jpg" height = 200px>](http://i.imgur.com/py3Q0Vs.jpg)
-[<img src="http://i.imgur.com/yEUuHYf.jpg" height = 200px>](http://i.imgur.com/yEUuHYf.jpg)
 
 The USB port was resized on the device and cap itself, which can now snugly fit over the device. Unfortunately, the same error as before happened with the support struts. I decided to approach this in a different way...
 
