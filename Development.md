@@ -61,4 +61,7 @@ Armature wire was used to take measurements for an earpiece, and clay prototypes
 
 Measurements were taken of the components to be used in the device. Unfortunately, one component wasn't accounted for, and therefore the device will need to be redesigned. 
 
+##Final Design
+
 [<img src="http://i.imgur.com/FGLIMXe.jpg" height = 200px>](http://i.imgur.com/FGLIMXe.jpg)
+I'd decided to ditch the earpiece, and instead have the whole thing as one unit.
